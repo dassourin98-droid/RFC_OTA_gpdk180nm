@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Cadence run directories and logs (keep the library export and netlists only)
+simulation/
+*.log
+*.cdslck
+*.oa-
+.cadence/
+libManager.log*
+panic*.log
